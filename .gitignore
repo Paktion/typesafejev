@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python and Node
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+
+# TypeSafe's docs: download with `jev sync-docs`, do not republish
+docs/
